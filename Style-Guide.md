@@ -35,3 +35,5 @@ DITでのスタイルガイドです。DITのリポジトリへpushする際は�
 ## JavaScript
 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript/tree/master/es5)に準拠します。
 
+## 支援鶴
+* [JSCS](http://jscs.info/) — JavaScript Code Style
